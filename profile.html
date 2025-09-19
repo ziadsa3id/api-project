@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+    <title>profile</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-primary nav-st ">
+                <div class="container-fluid">
+                  <a class="navbar-brand text-light" href="#" style="font-family: cursive;"><i class="fa fa-book logo-hover" style="font-size: 60px;  color: #0b022d; transition: 1s;" aria-hidden="true"></i>
+                  MEC</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse ul-st" id="navbarNav">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a class="nav-link text-light active" style="border-bottom: 1px solid white !important;" aria-current="page" href="#">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link text-light" href="#">Contact Us</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link text-light" href="#">About Us</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link text-light " href="/login.html">Register</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Jave Script</a></li>
+                          <li><a class="dropdown-item" href="#">PHP</a></li>
+                          <li><a class="dropdown-item" href="#">C#</a></li>
+                          <li><a class="dropdown-item" href="#">C++</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li><a class="dropdown-item" href="#">propose course</a></li>
+                        </ul>
+                      </li>
+                      <!-- <li class="nav-item">
+                        <button onclick="profullpage()" style="background-color: rgba(255, 222, 173, 0); font-size: 44px; border: none;"><i class="fa fa-user" aria-hidden="true"></i>
+                        </button>
+                      </li> -->
+                      <li class="nav-item">
+                        <a class="nav-link text-light btn btn-danger" id="logOut" href="#">Log out</a>
+                      </li>
+    
+                    </ul>
+                    <!-- <button class="btn btn-warning"><a class="link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="login.html">Login</a></button> -->
+                  </div>
+                </div>
+              </nav>
+        </div>
+        </header>
+
+    <!-- <div id="profileData">
+    </div> -->
+    <table class="table">
+      <thead>
+        <tr>
+          <th scope="col">Id</th>
+          <th scope="col">Email</th>
+          <th scope="col">firstName</th>
+          <th scope="col">lastName</th>
+          <th scope="col">age</th>
+          <th scope="col">Phone</th>
+          <th scope="col">photo</th>
+
+  
+        </tr>
+      </thead>
+      <tbody id="profileData">
+        
+      </tbody>
+    </table>
+
+    <div class="container Update-profile" id="showUpdateProfile">
+      <label>First Name</label>
+      <input class="form-control" id="firstNameProfile" type="text" placeholder="Name" aria-label="default input example">
+      <label>Last Name</label>
+      <input class="form-control" id="lastNameProfile" type="text" placeholder="Last Name" aria-label="default input example">
+      <label>phone</label>
+      <input class="form-control" id="phoneProfile" type="text" placeholder="phone" aria-label="default input example">
+      <label>age</label>
+      <input class="form-control" id="ageProfile" type="number" placeholder="age" aria-label="default input example">   
+      <label>photo</label>
+      <input type="file" name="" id="photoProfile">  
+      <button  class="btn btn-primary" id="btnUpdateProfile">Update</button>
+  </div>
+
+    <script src="profileUser.js"></script>
+
+</body>
+</html>

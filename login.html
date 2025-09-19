@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css"> -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style-login.css">
+    <title>Document</title>
+    <style>
+        body{
+        background: url("ph/a.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        }
+        .wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: rgb(39, 39, 39,0.4);
+}
+    </style>
+</head>
+<body>
+    <!--------------------------------nav---------------------------------------------->
+    <div class="wrapper">
+        <nav class="nav">
+        <div class="nav-logo">
+            <p>LOGO .</p>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <ul>
+                    <li><a href="home.html" class="link active">Home</a></li>
+                    <li><a href="#" class="link">Link</a></li>
+                    <li><a href="#" class="link">Link</a></li>
+                    <li><a href="#" class="link">Link</a></li>
+                </ul>
+            </div>
+            <div class="nav-button">
+                <button class="btn white-btn" id="loginBtn" onclick="login()">Login</button>
+            <button class="btn" id="registerBtn" onclick="register()">Sign Up</button>
+        </div>
+        <div class="nav-menu-btn">
+            <i class="bx bx-menu" onclick="myMenfunction()"></i>
+        </div>
+    </nav>
+    <!-----------------------------------form box-------------------------------------------->
+    <div class="form-box">
+        <!-----------------------------------login form-------------------------------------------->
+        <div class="login-container" id="login">
+            <div class="top">
+                <span>Don't have an acconunt?<a href="#" onclick="register()">Sign Up</a></span>
+                <header>Login</header>
+            </div>
+            <div class="input-box">
+                <input type="text" id="logInEmail" class="input-field" placeholder="Email">
+                <i class="bx bx-user login-i"></i>
+            </div>
+            <div class="input-box">
+                <input type="password" id="logInPassword" class="input-field" placeholder="Password">
+                <i class="bx bx-lock-alt login-i"></i>
+            </div>
+            <div class="input-box">
+                <input type="submit" id="logIn" class="submit" value="Sign In">
+            </div>
+            <div class="two-col">
+                <div class="one">
+                    <input type="checkbox" id="login-check">
+                    <label for="login-check">Remember Me</label>
+                </div>
+                <div class="two">
+                    <label><a id="forgetPass" href="#">Forget Password?</a></label>
+                </div>
+            </div>
+        </div>
+        <div id="forgetContainer" class="forget-password-input">
+            <h1>please Enter your Email</h1>
+            <input type="email" id="forgetInput" placeholder="enter your email">
+            <button id="forgetEnter">Enter</button>
+        </div>
+        <div id="enterPass" class="enter-new-password">
+            <input id="urlPass" type="text" placeholder="enter URL">
+            <input id="newPassword" type="password"  placeholder="password">
+            <input id="newPasswordConfirm" type="password"  placeholder="Confirm Password">
+            <button id="changePassword">Enter</button>
+        </div>
+        <!-----------------------------------regestration form-------------------------------------------->
+        <div class="register-container" id="register">
+            <div class="top">
+                <span>Have an acconunt?<a href="#" onclick="login()">Login</a></span>
+                <header>Sign Up</header>
+             </div>
+             <div class="two-forms">
+                 <div class="input-box">
+                     <input type="text" class="input-field" placeholder="Firstname" id="firstname">
+                     <p></p>
+                     <i class="bx bx-user box-i" ></i>
+                    
+                 </div>
+                 <div class="input-box">
+                     <input type="text" class="input-field width" placeholder="Lastname" id="lastname">
+                     <p></p>
+                     <i class="bx bx-user box-i"></i>
+                     
+                 </div>
+             </div>
+             <div class="two-forms">
+                <div class="input-box">
+                    <input type="number" class="input-field" placeholder="Age" id="age">
+                    <p></p>
+                    <i class="bx bx-user box-i" ></i>
+                    
+                </div>
+                <div class="input-box">
+                    <input type="text" class="input-field width" placeholder="Register as" id="registeras">
+                    <p></p>
+                    <i class="bx bx-user box-i" ></i>
+                 
+                </div>
+            </div>
+            <div class="input-box">
+                <input type="number" class="input-field width-tool" placeholder="phone" id="phone">
+                <p></p>
+                <i class="bx bx-envelope box-i" ></i>
+            </div>
+         <div class="input-box">
+             <input type="email" class="input-field width-tool" placeholder="Email" id="email">
+             <p></p>
+             <i class="bx bx-envelope box-i" ></i>
+          
+         </div>
+         <div class="input-box">
+             <input type="password" class="input-field width-tool" placeholder="Password" id="password">
+             <p></p>
+             <i class="bx bx-lock-alt box-i" ></i>
+          
+         </div>
+         <div class="input-box">
+            <input type="password" class="input-field width-tool" placeholder="Confirm Password" id="confirmpassword">
+            <p></p>
+            <i class="bx bx-lock-alt box-i" ></i>
+           
+        </div>
+         <div class="input-box">
+             <input type="submit" class="submit" value="Riegister" id="signupbtn">
+         </div>
+         <div class="two-col">
+             <div class="one">
+                 <input type="checkbox" id="register-check">
+                 <label for="register-check">Remember Me</label>
+             </div>
+             <div class="two">
+                 <label><a href="#">Terms & condition</a></label>
+             </div>
+         </div>
+     </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<!-- <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script> -->
+    <script src="script.js"></script>
+</body>
+</html>
